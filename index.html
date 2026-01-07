@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>台灣國高中課程查詢</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>台灣國高中課程查詢工具</h1>
+  </header>
+  <main>
+    <section>
+      <h2>查詢課程內容</h2>
+      <form id="query-form">
+        <label for="grade">選擇年級：</label>
+        <select id="grade" name="grade">
+          <option value="國一">國一</option>
+          <option value="國二">國二</option>
+          <option value="國三">國三</option>
+          <option value="高一">高一</option>
+          <option value="高二">高二</option>
+          <option value="高三">高三</option>
+        </select>
+        <label for="subject">選擇科目：</label>
+        <select id="subject" name="subject">
+          <option value="國文">國文</option>
+          <option value="數學">數學</option>
+          <option value="英文">英文</option>
+          <option value="自然">自然</option>
+          <option value="社會">社會</option>
+        </select>
+        <button type="submit">查詢</button>
+      </form>
+    </section>
+    <section id="result">
+      <h2>課程內容</h2>
+      <p id="course-content">請選擇年級和科目後點擊查詢。</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
